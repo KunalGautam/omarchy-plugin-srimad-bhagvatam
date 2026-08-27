@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "srimad-bhagavatam",
+  "name": "Śrīmad-Bhāgavatam Explorer",
+  "version": "1.0.0",
+  "author": "Kunal",
+  "license": "MIT",
+  "description": "Explore all 12 Cantos of Śrīmad-Bhāgavatam with Canto, Chapter, and Verse dropdown selectors, Sanskrit Devanagari, English translations, purports, word-by-word synonyms, speakable pronunciation (सरल लिप्यंतरण), speaker tags, and ELI5 summaries.",
+  "kinds": [
+    "bar-widget",
+    "panel"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "panel": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Śrīmad-Bhāgavatam",
+    "category": "Education",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  },
+  "omarchy": {
+    "clonedFrom": "srimad-bhagavatam"
+  }
+}
